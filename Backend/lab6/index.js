@@ -1,8 +1,11 @@
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
+import mongoose from "mongoose";
 
 const port = 3000;
+
+dotenv.config();
 
 const app = express();
 
